@@ -2,7 +2,18 @@
 
 All notable changes to Campaign Mode are documented here.
 
-## v0.4.9 — Current Release
+## v0.4.10 — Current Release
+
+- **Council ACL mode** — Mention ACL when convening the Council (`/council acl`, "run the council in ACL") and it runs end to end in ACL (AISP Common Language): plain, exact English that keeps every claim's source and strength.
+  - Step 0 detects ACL mode; loads the `acl` skill when installed, otherwise applies the embedded ACL Quick start rules
+  - Step 2b converts any notes or file passed with the command into an ACL brief at `.campaign/council-brief.md`, used by every animal instead of the raw notes
+  - Step 4: animals keep their speaker tag and one in-character sentence, then give labelled, attributed ACL lines (`OBSERVATION (Cat): ...`, `ASSUMPTION`, `PREDICTION`, `SHOULD`, `MUST_NOT`, `QUESTION`)
+  - Step 5: Simon writes the synthesis as an ACL handoff (DECISION NEEDED, GOAL, themes, CONFLICT lines kept unresolved, MUST/MUST_NOT, NEXT with owner, QUESTION) and may not strengthen any claim
+  - Step 6 / 6a: report gets `acl: true`, verbatim ACL lines per animal and a `Synthesis (ACL handoff)` section; `acl_check.py` runs the synthesis against the animal reports, plus a meaning check, appended as `### ACL check`
+  - Step 7: Gandalf treats ASSUMPTION and PREDICTION lines as things to test when framing a quest
+  - ADR-CM-020 records the decision
+
+## v0.4.9
 
 - **Afterlife Library pack** — New 9-profile theme for reading quests, based on the "Horatio, The Book Recommender" persona. Horatio (Gandalf) is an afterlife librarian who turns the reader's taste into success criteria. Each animal and NPC is a chair at the table, written as a craft lens inspired by a genre author's style rather than an impersonation: The Parry Chair (Bear, the vibe), The Vance Chair (Cat, the flaws), The Feist Chair (Owl, cost per hour and series liability), The Barnes Chair (Rabbit, better and worse comparisons), The Rosenberg Chair (Wolf, relationships and every chair heard), The Eddings Chair (Puppy, the hook and the 80 percent rule), The Corey Chair (Guardian, the wank factor gate) and The Sanderson Chair (Dragon, show versus tell against the reader's criteria)
   - Gandalf SKILL.md (both copies): Phase 2 pack menu lists Afterlife Library

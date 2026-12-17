@@ -149,7 +149,7 @@ That's one quest. Yours will be different — but the structure holds whether yo
 | Command | What it does |
 |---------|-------------|
 | `/campaign-setup` | Set up Campaign Mode in your project |
-| `/council` | All six animals analyse your project; Simon synthesises their findings |
+| `/council` | All six animals analyse your project; Simon synthesises their findings. Add `acl` (e.g. `/council acl <notes>`) to run it in ACL: labelled, attributed claims and an ACL handoff from Simon |
 | `/start-quest` | Begin a new quest with Gandalf |
 | `/continue-quest` | Re-enter an active campaign where you left off |
 | `/gandalf-agent` | Consult the mentor |
